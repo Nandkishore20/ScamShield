@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">स्कैमशील्ड इंडिया</string>
+    <string name="app_tagline">आपका मूक ठगी-रोधी अभिभावक</string>
+    <string name="notif_shield_active_title">🛡️ स्कैमशील्ड सक्रिय</string>
+    <string name="notif_shield_active_body">आपकी कॉल पर चुपचाप नज़र रख रहा है</string>
+    <string name="notif_scam_title">🚨 ठगी कॉल रोकी गई!</string>
+    <string name="notif_scam_body">आपका फ़ोन लॉक हो गया है। परिवार को सूचित किया गया।</string>
+    <string name="device_admin_label">स्कैमशील्ड डिवाइस एडमिन</string>
+    <string name="device_admin_description">स्कैमशील्ड इसका उपयोग केवल ठगी की पुष्टि होने पर आपका फ़ोन लॉक करने के लिए करता है। कोई अन्य डेटा एकत्र नहीं किया जाता।</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Color resources used by XML themes -->
+    <color name="crimson_500">#BF2020</color>
+    <color name="crimson_700">#7A0D0D</color>
+    <color name="crimson_50">#FBECEC</color>
+    <color name="amber_500">#D08800</color>
+    <color name="forest_500">#2A7A2A</color>
+    <color name="charcoal_900">#0E0D0C</color>
+    <color name="charcoal_800">#1A1917</color>
+    <color name="charcoal_100">#E8E6E1</color>
+    <color name="white">#FFFFFF</color>
+    <color name="off_white">#FAF9F7</color>
+</resources>

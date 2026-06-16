@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ScamShield India</string>
+    <string name="app_tagline">Your Silent Guardian Against Scams</string>
+
+    <!-- Notifications -->
+    <string name="notif_shield_active_title">🛡️ ScamShield Active</string>
+    <string name="notif_shield_active_body">Monitoring your calls silently</string>
+    <string name="notif_scam_title">🚨 SCAM CALL BLOCKED!</string>
+    <string name="notif_scam_body">Your device has been locked. Family notified.</string>
+
+    <!-- Warning Overlay -->
+    <string name="warning_title_hi">⚠️ यह एक ठगी कॉल हो सकती है!</string>
+    <string name="warning_title_en">⚠️ This may be a SCAM CALL!</string>
+    <string name="warning_safe_btn_hi">✓ यह सुरक्षित है</string>
+    <string name="warning_safe_btn_en">This is Safe — Continue</string>
+    <string name="warning_lock_btn_hi">🔒 कॉल काटें और लॉक करें</string>
+    <string name="warning_lock_btn_en">End Call &amp; Lock Now</string>
+    <string name="warning_countdown">%1$d सेकंड में लॉक होगा / Locking in %1$d seconds</string>
+
+    <!-- Permissions -->
+    <string name="perm_rationale_mic">ScamShield को कॉल के दौरान ठगी के शब्द सुनने के लिए माइक्रोफ़ोन की जरूरत है।</string>
+    <string name="perm_rationale_phone">कॉल स्क्रीन करने के लिए फ़ोन की जानकारी जरूरी है।</string>
+
+    <!-- Device Admin -->
+    <string name="device_admin_label">ScamShield Device Admin</string>
+    <string name="device_admin_description">ScamShield इसका उपयोग केवल ठगी की पुष्टि होने पर आपका फ़ोन लॉक करने के लिए करता है।</string>
+
+    <!-- Emergency -->
+    <string name="cybercrime_helpline">1930</string>
+    <string name="cybercrime_website">cybercrime.gov.in</string>
+</resources>

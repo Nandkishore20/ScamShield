@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <domain-config cleartextTrafficPermitted="false">
+        <!-- Bhashini STT API (Govt. of India) -->
+        <domain includeSubdomains="true">bhashini.gov.in</domain>
+        <domain includeSubdomains="true">asr-api.bhashini.gov.in</domain>
+        <!-- Gemini AI API -->
+        <domain includeSubdomains="true">generativelanguage.googleapis.com</domain>
+    </domain-config>
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!--
+        This XML theme is ONLY used to:
+          1. Set status/nav bar colors before Compose loads
+          2. Host the splash screen
+
+        All Material3 theming happens inside Compose via ScamShieldTheme.kt —
+        NOT here. So we inherit from AppCompat (always available) rather than
+        Theme.Material3 (which requires the XML theme artifact separately).
+    -->
+    <style name="Theme.ScamShield" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+    </style>
+
+    <!-- Splash screen theme — shown before Compose loads -->
+    <style name="Theme.ScamShield.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#BF2020</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_shield</item>
+        <item name="windowSplashScreenIconBackgroundColor">#9A1212</item>
+        <item name="postSplashScreenTheme">@style/Theme.ScamShield</item>
+    </style>
+
+    <!-- In-Call UI Theme -->
+    <style name="Theme.ScamShield.Call" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="android:windowBackground">@android:color/black</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+
+</resources>
